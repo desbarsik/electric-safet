@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Электробезопасность</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <button id="menu-toggle" class="btn btn-icon" aria-label="Меню">☰</button>
+    <span class="header-title">Электробезопасность</span>
+    <button id="btn-stats" class="btn btn-secondary">📊 Статистика</button>
+  </header>
+
+  <nav id="sidebar">
+    <div class="sidebar-header">
+      <span>Меню</span>
+      <button id="sidebar-close" class="btn btn-icon">✕</button>
+    </div>
+    <ul class="sidebar-menu">
+      <li><button class="menu-item" data-action="all">🔀 Все вопросы</button></li>
+      <li><button class="menu-item" data-action="missed">🔁 Только ошибки</button></li>
+      <li><button class="menu-item" data-action="topics">📂 По темам</button></li>
+      <li><button class="menu-item" data-action="stats">📊 Статистика</button></li>
+      <li><button class="menu-item menu-item-danger" data-action="reset">🔄 Сбросить прогресс</button></li>
+    </ul>
+    <div id="topic-submenu" class="topic-submenu" style="display:none"></div>
+  </nav>
+
+  <div id="overlay" class="overlay"></div>
+
+  <main>
+    <div id="card-container"></div>
+    <div id="stats-container" style="display:none"></div>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="stats.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
